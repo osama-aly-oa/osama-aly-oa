@@ -9,7 +9,7 @@ I'm a **Software Engineer** with experience in full-stack development and a focu
 
 My interests include software architecture, system design, and building maintainable applications.
 
-**Fun fact:** I still don't own a yellow rubber duck. 🐤
+😁 Fun fact: I still don't own a yellow rubber duck. 🐤
 
 <br clear="both"/>
 
