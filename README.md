@@ -18,7 +18,7 @@ My interests include software architecture, system design, and building maintain
 
 <p align="left">
   <a href="https://www.linkedin.com/in/osama-aly-oa/" title="LinkedIn"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="40" height="40"/></a>&nbsp;&nbsp;
-  <a href="mailto:osama.aly.dev@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" width="40" height="40"/></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=osama.aly.dev@gmail.com" title="Email me via Gmail"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" width="40" height="40"/></a>
 </p>
 
 <br clear="both"/>
