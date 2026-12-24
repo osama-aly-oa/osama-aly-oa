@@ -1,10 +1,7 @@
-<h1 align="center">Hello World
-    <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-, I'm Osama</h1>
-<h3 align="center">Software Engineer</h3>
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=FullStack%20Developer;Always%20improving&font=Fira%20Code&center=true&width=440&height=45&color=363062&vCenter=true&size=22"></a>
-</p> 
+<h1 align="center">
+  Hello World, I'm Osama
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="Waving hand">
+</h1>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=osamamohammed-eslam&label=Profile%20views&color=0e75b6&style=flat" alt="profile-views
 Profile views" /> </p>
@@ -18,7 +15,6 @@ I'm a **Software Engineer** with a focus on **Backend Development**.
 
 - 😁 Fun fact: **I don't have a yellow rubber duck**
 
-<br clear="both"/>
 
 ### Connect with me
 
