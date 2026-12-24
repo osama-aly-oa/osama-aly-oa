@@ -5,7 +5,7 @@
 
 <br/>
 
-I'm a **Software Engineer** with experience in full-stack development and a focus on **Backend Engineering**.
+I'm a **Software Engineer** with experience in **Full-Stack Development**.
 
 My interests include software architecture, system design, and building maintainable applications.
 
