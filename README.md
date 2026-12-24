@@ -5,7 +5,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=osamamohammed-eslam&label=Profile%20views&color=0e75b6&style=flat" alt="profile-views
 Profile views" /> </p>
-<img src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" alt="A Programmer" align="right" width="300" />
+<img src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" alt="A Programmer" align="right" width="450" />
 
 I'm a **Software Engineer** with a focus on **Backend Development**.
 
