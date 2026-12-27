@@ -26,7 +26,7 @@ My interests include software architecture, system design, and building maintain
 ### 🛠 Languages and Tools
 
 <p>
-  <strong>Languages</strong>&nbsp;&nbsp;&nbsp;
+  <strong>Languages</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.typescriptlang.org/docs/" title="TypeScript"><img align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/></a>&nbsp;&nbsp;
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/></a>&nbsp;&nbsp;
   <a href="https://learn.microsoft.com/en-us/cpp/cpp/" title="C++"><img align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/></a>&nbsp;&nbsp;
@@ -34,19 +34,19 @@ My interests include software architecture, system design, and building maintain
 </p>
 
 <p>
-  <strong>Backend</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>Backend</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://nodejs.org/api/" title="Node.js"><img align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/></a>&nbsp;&nbsp;
   <a href="https://expressjs.com/en/guide/routing.html" title="Express.js"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express&theme=dark"><img align="middle" src="https://skillicons.dev/icons?i=express&theme=light" alt="Express.js" width="40" height="40"/></picture></a>
 </p>
 
 <p>
-  <strong>Databases</strong>&nbsp;&nbsp;&nbsp;
+  <strong>Databases &amp; ORM</strong>&nbsp;&nbsp;&nbsp;
   <a href="https://www.postgresql.org/docs/" title="PostgreSQL"><img align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"/></a>&nbsp;&nbsp;
-  <a href="https://learn.microsoft.com/en-us/sql/sql-server/" title="Microsoft SQL Server"><img align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="Microsoft SQL Server" width="40" height="40"/></a>
+  <a href="https://www.prisma.io/docs" title="Prisma"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=prisma&theme=dark"><img align="middle" src="https://skillicons.dev/icons?i=prisma&theme=light" alt="Prisma" width="40" height="40"/></picture></a>
 </p>
 
 <p>
-  <strong>Frontend</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>Frontend</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://react.dev/learn" title="React"><img align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React" width="40" height="40"/></a>&nbsp;&nbsp;
   <a href="https://nextjs.org/docs" title="Next.js"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs&theme=dark"><img align="middle" src="https://skillicons.dev/icons?i=nextjs&theme=light" alt="Next.js" width="40" height="40"/></picture></a>&nbsp;&nbsp;
   <a href="https://redux.js.org/introduction/getting-started" title="Redux"><img align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/redux/redux-original.svg" alt="Redux" width="40" height="40"/></a>&nbsp;&nbsp;
@@ -58,7 +58,7 @@ My interests include software architecture, system design, and building maintain
 </p>
 
 <p>
-  <strong>Tools</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>Tools</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://git-scm.com/docs" title="Git"><img align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" width="40" height="40"/></a>&nbsp;&nbsp;
   <a href="https://docs.github.com/en" title="GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github&theme=dark"><img align="middle" src="https://skillicons.dev/icons?i=github&theme=light" alt="GitHub" width="40" height="40"/></picture></a>
 </p>
