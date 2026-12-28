@@ -9,6 +9,8 @@ I'm a **Software Engineer** with experience in **Full-Stack Development**.
 
 My interests include software architecture, system design, and building maintainable applications.
 
+[Explore my portfolio](https://osama-aly-oa.github.io/portfolio/) for project demos, source code, and my résumé.
+
 😁 Fun fact: I still don't own a yellow rubber duck. 🐤
 
 <br clear="both"/>
